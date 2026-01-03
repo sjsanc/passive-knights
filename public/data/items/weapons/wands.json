@@ -1,0 +1,14 @@
+[
+  {
+    "id": "apprentice-wand",
+    "name": "Apprentice Wand",
+    "description": "A simple wand that channels magical energy for ranged attacks.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-wand",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "wand", "minDamage": 4, "maxDamage": 8, "attackSpeed": 2.4 }
+    }
+  }
+]

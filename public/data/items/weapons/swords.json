@@ -1,0 +1,38 @@
+[
+  {
+    "id": "iron-shortsword",
+    "name": "Iron Shortsword",
+    "description": "A short iron blade ideal for quick strikes.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-sword-short",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "sword", "minDamage": 4, "maxDamage": 7, "attackSpeed": 1.9 }
+    }
+  },
+  {
+    "id": "iron-longsword",
+    "name": "Iron Longsword",
+    "description": "A versatile iron sword with good reach.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-sword-long",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "sword", "minDamage": 6, "maxDamage": 10, "attackSpeed": 2.4 }
+    }
+  },
+  {
+    "id": "iron-broadsword",
+    "name": "Iron Broadsword",
+    "description": "A heavy two-handed iron sword that deals devastating blows.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-sword-broad",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "sword", "minDamage": 10, "maxDamage": 16, "attackSpeed": 3.2, "twoHanded": true }
+    }
+  }
+]

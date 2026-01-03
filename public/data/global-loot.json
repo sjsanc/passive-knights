@@ -1,0 +1,9 @@
+{
+  "items": [
+    {
+      "itemId": "health-potion",
+      "dropChance": 0.001,
+      "comment": "Very rare global drop"
+    }
+  ]
+}

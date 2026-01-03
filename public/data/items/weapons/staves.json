@@ -1,0 +1,14 @@
+[
+  {
+    "id": "oak-staff",
+    "name": "Oak Staff",
+    "description": "A sturdy oak staff used by mages to cast spells from a distance.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-staff",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "staff", "minDamage": 6, "maxDamage": 10, "attackSpeed": 2.6, "twoHanded": true }
+    }
+  }
+]

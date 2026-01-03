@@ -1,0 +1,26 @@
+[
+  {
+    "id": "leather-pants",
+    "name": "Leather Pants",
+    "description": "Flexible leather pants that provide protection without limiting movement.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-leather-legs",
+    "components": {
+      "equippable": { "slot": "legs" },
+      "armor": { "type": "leather", "armor": 6 }
+    }
+  },
+  {
+    "id": "iron-greaves",
+    "name": "Iron Greaves",
+    "description": "Heavy iron leg armor that provides strong protection for the lower body.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-iron-legs",
+    "components": {
+      "equippable": { "slot": "legs" },
+      "armor": { "type": "metal", "armor": 11 }
+    }
+  }
+]

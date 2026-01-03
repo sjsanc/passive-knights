@@ -1,0 +1,26 @@
+[
+  {
+    "id": "iron-pistol",
+    "name": "Iron Pistol",
+    "description": "A simple iron pistol with moderate firepower. Quick to reload.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-gun-pistol",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "gun", "minDamage": 8, "maxDamage": 13, "attackSpeed": 2.0 }
+    }
+  },
+  {
+    "id": "musket",
+    "name": "Musket",
+    "description": "A powerful two-handed musket with slow reload but devastating impact.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-gun-musket",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "gun", "minDamage": 14, "maxDamage": 22, "attackSpeed": 3.0, "twoHanded": true }
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "iron-axe",
+    "name": "Iron Axe",
+    "description": "A single-handed iron axe with a sharp edge.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-axe",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "axe", "minDamage": 5, "maxDamage": 11, "attackSpeed": 2.4 }
+    }
+  },
+  {
+    "id": "rusty-iron-greataxe",
+    "name": "Rusty Iron Greataxe",
+    "description": "A massive two-handed greataxe. Its rusted blade still cuts deep.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-greataxe-rusty",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "axe", "minDamage": 12, "maxDamage": 20, "attackSpeed": 3.6, "twoHanded": true }
+    }
+  }
+]

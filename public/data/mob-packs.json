@@ -1,0 +1,245 @@
+{
+  "arcadian-meadows": [
+    {
+      "id": "pack-am-1",
+      "name": "Drone Pair",
+      "mobs": [
+        { "mobId": "giant-hornet-drone", "count": 2 }
+      ],
+      "zoneId": "arcadian-meadows"
+    },
+    {
+      "id": "pack-am-2",
+      "name": "Scout Patrol",
+      "mobs": [
+        { "mobId": "giant-hornet-scout", "count": 2 }
+      ],
+      "zoneId": "arcadian-meadows"
+    },
+    {
+      "id": "pack-am-3",
+      "name": "Sprite Gathering",
+      "mobs": [
+        { "mobId": "grass-sprite", "count": 2 }
+      ],
+      "zoneId": "arcadian-meadows"
+    },
+    {
+      "id": "pack-am-4",
+      "name": "Mixed Swarm",
+      "mobs": [
+        { "mobId": "giant-hornet-drone", "count": 2 },
+        { "mobId": "grass-sprite", "count": 1 }
+      ],
+      "zoneId": "arcadian-meadows"
+    },
+    {
+      "id": "pack-am-5",
+      "name": "Scout Squadron",
+      "mobs": [
+        { "mobId": "giant-hornet-scout", "count": 2 },
+        { "mobId": "giant-hornet-drone", "count": 1 }
+      ],
+      "zoneId": "arcadian-meadows"
+    },
+    {
+      "id": "pack-am-6",
+      "name": "Nestwarder Guard",
+      "mobs": [
+        { "mobId": "giant-hornet-nestwarder", "count": 1 },
+        { "mobId": "giant-hornet-drone", "count": 2 }
+      ],
+      "zoneId": "arcadian-meadows"
+    },
+    {
+      "id": "pack-am-7",
+      "name": "Hive Defense",
+      "mobs": [
+        { "mobId": "giant-hornet-nestwarder", "count": 2 },
+        { "mobId": "giant-hornet-scout", "count": 1 }
+      ],
+      "zoneId": "arcadian-meadows"
+    },
+    {
+      "id": "pack-am-8",
+      "name": "Full Swarm",
+      "mobs": [
+        { "mobId": "giant-hornet-drone", "count": 2 },
+        { "mobId": "giant-hornet-scout", "count": 2 },
+        { "mobId": "grass-sprite", "count": 1 }
+      ],
+      "zoneId": "arcadian-meadows"
+    },
+    {
+      "id": "pack-am-boss",
+      "name": "Queen's Court",
+      "mobs": [
+        { "mobId": "giant-hornet-queen", "count": 1 },
+        { "mobId": "giant-hornet-nestwarder", "count": 2 }
+      ],
+      "zoneId": "arcadian-meadows"
+    }
+  ],
+  "shadybough-woods": [
+    {
+      "id": "pack-sw-1",
+      "name": "Owl Pair",
+      "mobs": [
+        { "mobId": "screech-owl", "count": 2 }
+      ],
+      "zoneId": "shadybough-woods"
+    },
+    {
+      "id": "pack-sw-2",
+      "name": "Wolf Duo",
+      "mobs": [
+        { "mobId": "hungry-wolf", "count": 2 }
+      ],
+      "zoneId": "shadybough-woods"
+    },
+    {
+      "id": "pack-sw-3",
+      "name": "Sprite Cluster",
+      "mobs": [
+        { "mobId": "forest-sprite", "count": 3 }
+      ],
+      "zoneId": "shadybough-woods"
+    },
+    {
+      "id": "pack-sw-4",
+      "name": "Treant Guardian",
+      "mobs": [
+        { "mobId": "wandering-treant", "count": 1 },
+        { "mobId": "forest-sprite", "count": 2 }
+      ],
+      "zoneId": "shadybough-woods"
+    },
+    {
+      "id": "pack-sw-5",
+      "name": "Wolf Pack",
+      "mobs": [
+        { "mobId": "hungry-wolf", "count": 3 }
+      ],
+      "zoneId": "shadybough-woods"
+    },
+    {
+      "id": "pack-sw-6",
+      "name": "Forest Hunters",
+      "mobs": [
+        { "mobId": "hungry-wolf", "count": 2 },
+        { "mobId": "screech-owl", "count": 2 }
+      ],
+      "zoneId": "shadybough-woods"
+    },
+    {
+      "id": "pack-sw-7",
+      "name": "Treant Pair",
+      "mobs": [
+        { "mobId": "wandering-treant", "count": 2 }
+      ],
+      "zoneId": "shadybough-woods"
+    },
+    {
+      "id": "pack-sw-8",
+      "name": "Wild Hunt",
+      "mobs": [
+        { "mobId": "hungry-wolf", "count": 2 },
+        { "mobId": "wandering-treant", "count": 1 },
+        { "mobId": "screech-owl", "count": 1 }
+      ],
+      "zoneId": "shadybough-woods"
+    },
+    {
+      "id": "pack-sw-boss",
+      "name": "Sentinel's Grove",
+      "mobs": [
+        { "mobId": "malignant-sentinel", "count": 1 },
+        { "mobId": "wandering-treant", "count": 1 },
+        { "mobId": "forest-sprite", "count": 2 }
+      ],
+      "zoneId": "shadybough-woods"
+    }
+  ],
+  "old-road-west": [
+    {
+      "id": "pack-orw-1",
+      "name": "Footpad Duo",
+      "mobs": [
+        { "mobId": "outlaw-footpad", "count": 2 }
+      ],
+      "zoneId": "old-road-west"
+    },
+    {
+      "id": "pack-orw-2",
+      "name": "Ruffian Pair",
+      "mobs": [
+        { "mobId": "outlaw-ruffian", "count": 2 }
+      ],
+      "zoneId": "old-road-west"
+    },
+    {
+      "id": "pack-orw-3",
+      "name": "Crow Murder",
+      "mobs": [
+        { "mobId": "crow", "count": 3 }
+      ],
+      "zoneId": "old-road-west"
+    },
+    {
+      "id": "pack-orw-4",
+      "name": "Ambush Party",
+      "mobs": [
+        { "mobId": "outlaw-footpad", "count": 2 },
+        { "mobId": "outlaw-ruffian", "count": 1 }
+      ],
+      "zoneId": "old-road-west"
+    },
+    {
+      "id": "pack-orw-5",
+      "name": "Henchman Guard",
+      "mobs": [
+        { "mobId": "outlaw-henchman", "count": 1 },
+        { "mobId": "outlaw-footpad", "count": 2 }
+      ],
+      "zoneId": "old-road-west"
+    },
+    {
+      "id": "pack-orw-6",
+      "name": "Bandit Squad",
+      "mobs": [
+        { "mobId": "outlaw-henchman", "count": 1 },
+        { "mobId": "outlaw-ruffian", "count": 2 }
+      ],
+      "zoneId": "old-road-west"
+    },
+    {
+      "id": "pack-orw-7",
+      "name": "Outlaw Gang",
+      "mobs": [
+        { "mobId": "outlaw-henchman", "count": 2 },
+        { "mobId": "outlaw-footpad", "count": 1 },
+        { "mobId": "outlaw-ruffian", "count": 1 }
+      ],
+      "zoneId": "old-road-west"
+    },
+    {
+      "id": "pack-orw-8",
+      "name": "Road Blockade",
+      "mobs": [
+        { "mobId": "outlaw-henchman", "count": 2 },
+        { "mobId": "outlaw-ruffian", "count": 2 }
+      ],
+      "zoneId": "old-road-west"
+    },
+    {
+      "id": "pack-orw-boss",
+      "name": "Ringleader's Band",
+      "mobs": [
+        { "mobId": "outlaw-ringleader", "count": 1 },
+        { "mobId": "outlaw-henchman", "count": 2 },
+        { "mobId": "outlaw-ruffian", "count": 1 }
+      ],
+      "zoneId": "old-road-west"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "leather-vest",
+    "name": "Leather Vest",
+    "description": "A sturdy leather vest offering light protection for the torso.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-leather-chest",
+    "components": {
+      "equippable": { "slot": "chest" },
+      "armor": { "type": "leather", "armor": 12 }
+    }
+  },
+  {
+    "id": "cloth-tunic",
+    "name": "Cloth Tunic",
+    "description": "A light fabric outfit that drapes around the knees",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "",
+    "components": {
+      "equippable": { "slot": "chest" },
+      "armor": { "type": "cloth", "armor": 5 }
+    }
+  }
+]

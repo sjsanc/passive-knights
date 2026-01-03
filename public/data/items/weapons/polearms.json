@@ -1,0 +1,26 @@
+[
+  {
+    "id": "wooden-spear",
+    "name": "Wooden Spear",
+    "description": "A simple wooden spear with a sharp stone tip. Good reach and speed.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-spear",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "polearm", "minDamage": 5, "maxDamage": 10, "attackSpeed": 2.2, "twoHanded": true }
+    }
+  },
+  {
+    "id": "iron-halberd",
+    "name": "Iron Halberd",
+    "description": "A heavy two-handed halberd combining axe and spear capabilities.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-halberd",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "polearm", "minDamage": 11, "maxDamage": 18, "attackSpeed": 3.0, "twoHanded": true }
+    }
+  }
+]

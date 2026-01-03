@@ -1,0 +1,14 @@
+[
+  {
+    "id": "warriors-talisman",
+    "name": "Warrior's Talisman",
+    "description": "A talisman inscribed with symbols of battle. Grants 100 rage.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "trinket-talisman",
+    "components": {
+      "equippable": { "slot": "trinket1" },
+      "resourceGrant": { "resourceType": "rage", "amount": 100 }
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "health-potion",
+    "name": "Health Potion",
+    "description": "Restores 50 health when HP drops below 30%.",
+    "rarity": "common",
+    "category": "consumable",
+    "icon": "potion-health",
+    "components": {
+      "consumable": {
+        "trigger": "hp_below",
+        "triggerThreshold": 30,
+        "charges": 1,
+        "actions": [
+          { "type": "heal", "baseHealing": 50 }
+        ]
+      }
+    }
+  },
+  {
+    "id": "mana-potion",
+    "name": "Mana Potion",
+    "description": "Restores 30 mana when mana drops below 20%.",
+    "rarity": "common",
+    "category": "consumable",
+    "icon": "potion-mana",
+    "components": {
+      "consumable": {
+        "trigger": "mana_below",
+        "triggerThreshold": 20,
+        "charges": 1,
+        "actions": [
+          { "type": "restore_resource", "resourceType": "mana", "resourceAmount": 30 }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "venom-sting",
+    "name": "Venom Sting",
+    "description": "Deals nature damage every second.",
+    "type": "dot",
+    "tickInterval": 1000,
+    "stackBehavior": "refresh",
+    "maxStacks": 1,
+    "damageType": "nature",
+    "icon": "effect-poison",
+    "damageScaling": [{ "stat": "attackPower", "coefficient": 0.05 }],
+    "_comment": "Default values for weapon on-hit. Abilities can override.",
+    "duration": 3000,
+    "damagePerTick": 3
+  },
+  {
+    "id": "burning",
+    "name": "Burning",
+    "description": "Taking fire damage every second. Scales with spell power.",
+    "type": "dot",
+    "tickInterval": 1000,
+    "stackBehavior": "refresh",
+    "maxStacks": 1,
+    "damageType": "fire",
+    "damageScaling": [{ "stat": "spellPower", "coefficient": 0.2 }],
+    "icon": "effect-burning"
+  },
+  {
+    "id": "bleed",
+    "name": "Bleeding",
+    "description": "Taking physical damage every second. Stacks up to 3 times. Scales with attack power.",
+    "type": "dot",
+    "tickInterval": 1000,
+    "stackBehavior": "stack",
+    "maxStacks": 3,
+    "damageType": "physical",
+    "damageScaling": [{ "stat": "attackPower", "coefficient": 0.1 }],
+    "icon": "effect-bleed"
+  },
+  {
+    "id": "chilled",
+    "name": "Chilled",
+    "description": "Movement and attack speed reduced by 30%.",
+    "type": "debuff",
+    "tickInterval": 0,
+    "stackBehavior": "refresh",
+    "maxStacks": 1,
+    "modifiers": {
+      "movementSpeedPercent": -0.3,
+      "attackSpeedPercent": -0.3
+    },
+    "icon": "effect-chilled"
+  },
+  {
+    "id": "renewal",
+    "name": "Renewal",
+    "description": "Healing every second. Scales with spell power.",
+    "type": "hot",
+    "tickInterval": 1000,
+    "stackBehavior": "refresh",
+    "maxStacks": 1,
+    "healingScaling": [{ "stat": "spellPower", "coefficient": 0.15 }],
+    "icon": "effect-renewal"
+  },
+  {
+    "id": "battle-fury",
+    "name": "Battle Fury",
+    "description": "Damage increased by 15%.",
+    "type": "buff",
+    "tickInterval": 0,
+    "stackBehavior": "refresh",
+    "maxStacks": 1,
+    "modifiers": {
+      "damagePercent": 0.15
+    },
+    "icon": "effect-battle-fury"
+  }
+]

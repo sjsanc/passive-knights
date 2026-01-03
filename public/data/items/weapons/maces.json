@@ -1,0 +1,14 @@
+[
+  {
+    "id": "iron-mace",
+    "name": "Iron Mace",
+    "description": "A solid iron mace effective against armored foes.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-mace",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "mace", "minDamage": 5, "maxDamage": 9, "attackSpeed": 2.5 }
+    }
+  }
+]

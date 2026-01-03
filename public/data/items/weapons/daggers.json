@@ -1,0 +1,20 @@
+[
+  {
+    "id": "venomous-stinger",
+    "name": "Venomous Stinger",
+    "description": "A wicked dagger fashioned from the stinger of the Hornet Queen. Its edge glistens with residual venom that poisons enemies on hit.",
+    "rarity": "uncommon",
+    "category": "equipment",
+    "icon": "weapon-dagger-venom",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": {
+        "type": "dagger",
+        "minDamage": 6,
+        "maxDamage": 10,
+        "attackSpeed": 1.6,
+        "onHit": [{ "trigger": "onHit", "effectId": "venom-sting" }]
+      }
+    }
+  }
+]

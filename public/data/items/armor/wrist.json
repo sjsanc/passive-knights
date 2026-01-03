@@ -1,0 +1,14 @@
+[
+  {
+    "id": "leather-braces",
+    "name": "Leather Braces",
+    "description": "Leather arm guards that protect the forearms.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-leather-wrist",
+    "components": {
+      "equippable": { "slot": "wrist" },
+      "armor": { "type": "leather", "armor": 6 }
+    }
+  }
+]

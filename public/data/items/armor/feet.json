@@ -1,0 +1,14 @@
+[
+  {
+    "id": "leather-boots",
+    "name": "Leather Boots",
+    "description": "Comfortable leather boots suitable for travel.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-leather-feet",
+    "components": {
+      "equippable": { "slot": "feet" },
+      "armor": { "type": "leather", "armor": 5 }
+    }
+  }
+]

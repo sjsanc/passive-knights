@@ -1,0 +1,14 @@
+[
+  {
+    "id": "light-crossbow",
+    "name": "Light Crossbow",
+    "description": "A compact crossbow that's easy to reload. Effective against armored foes.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-crossbow",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "crossbow", "minDamage": 7, "maxDamage": 11, "attackSpeed": 3.2, "twoHanded": true }
+    }
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "leather-gloves",
+    "name": "Leather Gloves",
+    "description": "Supple leather gloves that protect the hands.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-leather-hands",
+    "components": {
+      "equippable": { "slot": "hands" },
+      "armor": { "type": "leather", "armor": 4 }
+    }
+  },
+  {
+    "id": "cloth-mitts",
+    "name": "Cloth Mitts",
+    "description": "Comfortable, warm mitts for when it snows.",
+    "rarity": "common",
+    "category": "equipment",
+    "components": {
+      "equippable": { "slot": "hands" },
+      "armor": { "type": "cloth", "armor": 5 }
+    }
+  }
+]

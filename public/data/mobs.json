@@ -1,0 +1,316 @@
+[
+  {
+    "id": "giant-hornet-drone",
+    "name": "Giant Hornet Drone",
+    "type": "melee",
+    "category": "beast",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 40,
+      "strength": 6,
+      "agility": 5,
+      "intellect": 2,
+      "spirit": 3
+    },
+    "weapon": {
+      "attackSpeed": 2.0,
+      "minDamage": 4,
+      "maxDamage": 7
+    }
+  },
+  {
+    "id": "giant-hornet-scout",
+    "name": "Giant Hornet Scout",
+    "type": "ranged",
+    "category": "beast",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 35,
+      "strength": 4,
+      "agility": 7,
+      "intellect": 3,
+      "spirit": 3
+    },
+    "weapon": {
+      "attackSpeed": 2.2,
+      "minDamage": 5,
+      "maxDamage": 8
+    },
+    "meleeWeapon": {
+      "attackSpeed": 1.8,
+      "minDamage": 3,
+      "maxDamage": 5
+    }
+  },
+  {
+    "id": "grass-sprite",
+    "name": "Grass Sprite",
+    "type": "ranged",
+    "category": "elemental",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 30,
+      "strength": 3,
+      "agility": 6,
+      "intellect": 8,
+      "spirit": 5
+    },
+    "weapon": {
+      "attackSpeed": 2.3,
+      "minDamage": 6,
+      "maxDamage": 10
+    },
+    "meleeWeapon": {
+      "attackSpeed": 2.0,
+      "minDamage": 2,
+      "maxDamage": 4
+    }
+  },
+  {
+    "id": "giant-hornet-nestwarder",
+    "name": "Giant Hornet Nestwarder",
+    "type": "melee",
+    "category": "beast",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 55,
+      "strength": 8,
+      "agility": 4,
+      "intellect": 2,
+      "spirit": 4
+    },
+    "weapon": {
+      "attackSpeed": 2.6,
+      "minDamage": 6,
+      "maxDamage": 9
+    }
+  },
+  {
+    "id": "giant-hornet-queen",
+    "name": "Giant Hornet Queen",
+    "type": "ranged",
+    "category": "beast",
+    "isBoss": true,
+    "baseStats": {
+      "hp": 120,
+      "strength": 7,
+      "agility": 8,
+      "intellect": 5,
+      "spirit": 6
+    },
+    "weapon": {
+      "attackSpeed": 2.4,
+      "minDamage": 8,
+      "maxDamage": 12
+    },
+    "meleeWeapon": {
+      "attackSpeed": 2.0,
+      "minDamage": 5,
+      "maxDamage": 8
+    },
+    "specialTraits": ["poison"]
+  },
+  {
+    "id": "wandering-treant",
+    "name": "Wandering Treant",
+    "type": "melee",
+    "category": "elemental",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 60,
+      "strength": 8,
+      "agility": 3,
+      "intellect": 4,
+      "spirit": 6
+    },
+    "weapon": {
+      "attackSpeed": 2.8,
+      "minDamage": 7,
+      "maxDamage": 10
+    }
+  },
+  {
+    "id": "forest-sprite",
+    "name": "Forest Sprite",
+    "type": "ranged",
+    "category": "elemental",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 32,
+      "strength": 3,
+      "agility": 7,
+      "intellect": 8,
+      "spirit": 4
+    },
+    "weapon": {
+      "attackSpeed": 2.2,
+      "minDamage": 5,
+      "maxDamage": 9
+    },
+    "meleeWeapon": {
+      "attackSpeed": 2.0,
+      "minDamage": 2,
+      "maxDamage": 4
+    }
+  },
+  {
+    "id": "screech-owl",
+    "name": "Screech Owl",
+    "type": "melee",
+    "category": "beast",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 35,
+      "strength": 5,
+      "agility": 9,
+      "intellect": 3,
+      "spirit": 3
+    },
+    "weapon": {
+      "attackSpeed": 1.6,
+      "minDamage": 4,
+      "maxDamage": 6
+    }
+  },
+  {
+    "id": "hungry-wolf",
+    "name": "Hungry Wolf",
+    "type": "melee",
+    "category": "beast",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 45,
+      "strength": 7,
+      "agility": 8,
+      "intellect": 2,
+      "spirit": 4
+    },
+    "weapon": {
+      "attackSpeed": 1.8,
+      "minDamage": 6,
+      "maxDamage": 9
+    },
+    "specialTraits": ["fast"]
+  },
+  {
+    "id": "malignant-sentinel",
+    "name": "Malignant Sentinel",
+    "type": "melee",
+    "category": "elemental",
+    "isBoss": true,
+    "baseStats": {
+      "hp": 130,
+      "strength": 10,
+      "agility": 4,
+      "intellect": 6,
+      "spirit": 8
+    },
+    "weapon": {
+      "attackSpeed": 3.0,
+      "minDamage": 9,
+      "maxDamage": 13
+    },
+    "specialTraits": ["thorns"]
+  },
+  {
+    "id": "outlaw-footpad",
+    "name": "Outlaw Footpad",
+    "type": "melee",
+    "category": "humanoid",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 42,
+      "strength": 6,
+      "agility": 7,
+      "intellect": 3,
+      "spirit": 3
+    },
+    "weapon": {
+      "attackSpeed": 1.9,
+      "minDamage": 5,
+      "maxDamage": 8
+    },
+    "specialTraits": ["poison"]
+  },
+  {
+    "id": "outlaw-ruffian",
+    "name": "Outlaw Ruffian",
+    "type": "ranged",
+    "category": "humanoid",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 38,
+      "strength": 5,
+      "agility": 8,
+      "intellect": 3,
+      "spirit": 3
+    },
+    "weapon": {
+      "attackSpeed": 2.2,
+      "minDamage": 6,
+      "maxDamage": 9
+    },
+    "meleeWeapon": {
+      "attackSpeed": 1.9,
+      "minDamage": 4,
+      "maxDamage": 6
+    }
+  },
+  {
+    "id": "outlaw-henchman",
+    "name": "Outlaw Henchman",
+    "type": "melee",
+    "category": "humanoid",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 50,
+      "strength": 8,
+      "agility": 5,
+      "intellect": 3,
+      "spirit": 4
+    },
+    "weapon": {
+      "attackSpeed": 2.4,
+      "minDamage": 7,
+      "maxDamage": 10
+    }
+  },
+  {
+    "id": "crow",
+    "name": "Crow",
+    "type": "melee",
+    "category": "beast",
+    "isBoss": false,
+    "baseStats": {
+      "hp": 28,
+      "strength": 4,
+      "agility": 9,
+      "intellect": 2,
+      "spirit": 2
+    },
+    "weapon": {
+      "attackSpeed": 1.5,
+      "minDamage": 3,
+      "maxDamage": 5
+    }
+  },
+  {
+    "id": "outlaw-ringleader",
+    "name": "Outlaw Ringleader",
+    "type": "melee",
+    "category": "humanoid",
+    "isBoss": true,
+    "baseStats": {
+      "hp": 125,
+      "strength": 9,
+      "agility": 7,
+      "intellect": 4,
+      "spirit": 5
+    },
+    "weapon": {
+      "attackSpeed": 2.2,
+      "minDamage": 10,
+      "maxDamage": 14
+    }
+  }
+]

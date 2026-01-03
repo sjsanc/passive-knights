@@ -1,0 +1,14 @@
+[
+  {
+    "id": "woolen-cape",
+    "name": "Woolen Cape",
+    "description": "A simple woolen-cape that provides warmth and light protection.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-cape-wool",
+    "components": {
+      "equippable": { "slot": "cloak" },
+      "armor": { "type": "cloth", "armor": 4 }
+    }
+  }
+]

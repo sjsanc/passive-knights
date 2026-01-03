@@ -1,0 +1,13 @@
+[
+  {
+    "id": "silver-necklace",
+    "name": "Silver Necklace",
+    "description": "A simple silver necklace that provides minor magical protection.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-necklace-silver",
+    "components": {
+      "equippable": { "slot": "necklace" }
+    }
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "hunting-bow",
+    "name": "Hunting Bow",
+    "description": "A simple wooden bow for hunting game. Longest range of all weapons.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "weapon-bow",
+    "components": {
+      "equippable": { "slot": "mainHand" },
+      "weapon": { "type": "bow", "minDamage": 5, "maxDamage": 9, "attackSpeed": 2.8, "twoHanded": true }
+    }
+  }
+]

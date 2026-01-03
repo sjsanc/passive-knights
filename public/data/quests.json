@@ -1,0 +1,205 @@
+{
+  "arcadian-meadows": [
+    {
+      "id": "am-errand-01",
+      "name": "Meadow Patrol",
+      "description": "Local farmers report increased hornet activity near their fields. Clear out the scouts before they establish new hives.",
+      "type": "errand",
+      "difficulty": 1,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": ["pack-am-1", "pack-am-2", "pack-am-3"],
+      "isBossQuest": false,
+      "questRewards": [
+        { "itemId": "health-potion", "minAmount": 1, "maxAmount": 1, "dropChance": 1.0 }
+      ]
+    },
+    {
+      "id": "am-errand-02",
+      "name": "Hornet Extermination",
+      "description": "A small hornet nest has been discovered on the outskirts of town. Eliminate the threat before it grows.",
+      "type": "errand",
+      "difficulty": 1,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": ["pack-am-2", "pack-am-1", "pack-am-3"],
+      "isBossQuest": false,
+      "questRewards": []
+    },
+    {
+      "id": "am-errand-03",
+      "name": "Sprite Scouting",
+      "description": "Mischievous grass sprites have been disturbing the meadows. Track them down and restore peace to the area.",
+      "type": "errand",
+      "difficulty": 2,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": ["pack-am-3", "pack-am-4", "pack-am-5"],
+      "isBossQuest": false,
+      "questRewards": []
+    },
+    {
+      "id": "am-errand-04",
+      "name": "Nestwarder Hunt",
+      "description": "Elite hornet nestwarders have been spotted protecting new hive locations. Take them down to prevent expansion.",
+      "type": "errand",
+      "difficulty": 2,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": ["pack-am-4", "pack-am-5", "pack-am-6"],
+      "isBossQuest": false,
+      "questRewards": []
+    },
+    {
+      "id": "am-errand-05",
+      "name": "Clear the Hives",
+      "description": "Multiple hornet hives threaten the harvest. Strike fast and strike hard to protect the farmlands.",
+      "type": "errand",
+      "difficulty": 2,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": ["pack-am-5", "pack-am-6", "pack-am-7"],
+      "isBossQuest": false,
+      "questRewards": []
+    },
+    {
+      "id": "am-errand-06",
+      "name": "Protect the Farmlands",
+      "description": "The hornets are mounting a coordinated assault on nearby farms. Defend the fields from their aggressive swarms.",
+      "type": "errand",
+      "difficulty": 3,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": ["pack-am-6", "pack-am-7", "pack-am-8"],
+      "isBossQuest": false,
+      "questRewards": []
+    },
+    {
+      "id": "am-sortie-01",
+      "name": "Meadow Incursion",
+      "description": "Push deeper into hornet territory and clear out their forward outposts. A sustained assault is needed.",
+      "type": "sortie",
+      "difficulty": 2,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": ["pack-am-1", "pack-am-2", "pack-am-3", "pack-am-4", "pack-am-3", "pack-am-5", "pack-am-4"],
+      "isBossQuest": false,
+      "questRewards": []
+    },
+    {
+      "id": "am-sortie-02",
+      "name": "Hive Assault",
+      "description": "A major hornet hive has been located. Lead your knights in a coordinated strike to weaken their numbers.",
+      "type": "sortie",
+      "difficulty": 2,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": ["pack-am-2", "pack-am-4", "pack-am-3", "pack-am-5", "pack-am-4", "pack-am-6", "pack-am-5"],
+      "isBossQuest": false,
+      "questRewards": []
+    },
+    {
+      "id": "am-sortie-03",
+      "name": "Sprite Hunting Grounds",
+      "description": "The grass sprites have grown bold and numerous. Launch a sortie to cull their population and restore order.",
+      "type": "sortie",
+      "difficulty": 3,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": ["pack-am-4", "pack-am-5", "pack-am-6", "pack-am-5", "pack-am-7", "pack-am-6", "pack-am-7"],
+      "isBossQuest": false,
+      "questRewards": []
+    },
+    {
+      "id": "am-sojourn-01",
+      "name": "Deep Meadow Expedition",
+      "description": "Venture deep into the meadows to investigate reports of a growing hornet presence. This will be a long campaign.",
+      "type": "sojourn",
+      "difficulty": 2,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": [
+        "pack-am-1",
+        "pack-am-2",
+        "pack-am-3",
+        "pack-am-4",
+        "pack-am-5",
+        "pack-am-4",
+        "pack-am-6",
+        "pack-am-5",
+        "pack-am-7",
+        "pack-am-7"
+      ],
+      "isBossQuest": false,
+      "questRewards": [
+      ]
+    },
+    {
+      "id": "am-sojourn-02",
+      "name": "Hornet Stronghold Assault",
+      "description": "A major hornet stronghold has been discovered. Launch a sustained assault to break their defenses.",
+      "type": "sojourn",
+      "difficulty": 2,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": [
+        "pack-am-2",
+        "pack-am-4",
+        "pack-am-3",
+        "pack-am-5",
+        "pack-am-6",
+        "pack-am-5",
+        "pack-am-7",
+        "pack-am-6",
+        "pack-am-8",
+        "pack-am-7"
+      ],
+      "isBossQuest": false,
+      "questRewards": [
+      ]
+    },
+    {
+      "id": "am-sojourn-03",
+      "name": "Meadow Reclamation",
+      "description": "The hornets have overtaken the eastern meadows. Reclaim the territory through a prolonged campaign of cleansing strikes.",
+      "type": "sojourn",
+      "difficulty": 3,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": [
+        "pack-am-4",
+        "pack-am-5",
+        "pack-am-6",
+        "pack-am-5",
+        "pack-am-7",
+        "pack-am-6",
+        "pack-am-8",
+        "pack-am-7",
+        "pack-am-8",
+        "pack-am-8"
+      ],
+      "isBossQuest": false,
+      "questRewards": [
+      ]
+    },
+    {
+      "id": "am-voyage-boss",
+      "name": "Queen's Vengeance",
+      "description": "The Hornet Queen herself threatens the realm. Gather your strongest knights for an epic battle through her domain, culminating in a confrontation with the Queen and her royal guard.",
+      "type": "voyage",
+      "difficulty": 3,
+      "zoneId": "arcadian-meadows",
+      "mobPackIds": [
+        "pack-am-3",
+        "pack-am-4",
+        "pack-am-2",
+        "pack-am-5",
+        "pack-am-6",
+        "pack-am-4",
+        "pack-am-6",
+        "pack-am-5",
+        "pack-am-7",
+        "pack-am-7",
+        "pack-am-6",
+        "pack-am-8",
+        "pack-am-7",
+        "pack-am-8",
+        "pack-am-boss"
+      ],
+      "isBossQuest": true,
+      "questRewards": [
+        { "itemId": "venomous-stinger", "minAmount": 1, "maxAmount": 1, "dropChance": 1.0 }
+      ]
+    }
+  ],
+  "shadybough-woods": [],
+  "old-road-west": []
+}

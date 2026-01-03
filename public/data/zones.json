@@ -1,0 +1,112 @@
+[
+  {
+    "id": "arcadian-meadows",
+    "name": "Arcadian Meadows",
+    "accentColor": "#4ade80",
+    "difficultyRange": {
+      "min": 1,
+      "max": 3
+    },
+    "bossQuestThreshold": 0.75,
+    "enemyIds": [
+      "giant-hornet-drone",
+      "giant-hornet-scout",
+      "grass-sprite",
+      "giant-hornet-nestwarder",
+      "giant-hornet-queen"
+    ],
+    "nextZones": [
+      "shadybough-woods",
+      "old-road-west"
+    ],
+    "lootTable": {
+      "zoneSpecific": [
+        {
+          "itemType": "gold",
+          "minAmount": 10,
+          "maxAmount": 30,
+          "dropChance": 1.0
+        }
+      ],
+      "waveLootTable": [
+        { "itemId": "health-potion", "dropChance": 0.2 },
+        { "itemId": "leather-skullcap", "dropChance": 0.2 },
+        { "itemId": "leather-vest", "dropChance": 0.2 },
+        { "itemId": "leather-belt", "dropChance": 0.2 },
+        { "itemId": "leather-braces", "dropChance": 0.2 },
+        { "itemId": "leather-boots", "dropChance": 0.2 },
+        { "itemId": "leather-gloves", "dropChance": 0.2 },
+        { "itemId": "iron-shortsword", "dropChance": 0.2 },
+        { "itemId": "iron-longsword", "dropChance": 0.2 },
+        { "itemId": "iron-broadsword", "dropChance": 0.2 },
+        { "itemId": "iron-mace", "dropChance": 0.2 },
+        { "itemId": "iron-axe", "dropChance": 0.2 },
+        { "itemId": "rusty-iron-greataxe", "dropChance": 0.2 }
+      ],
+      "weightedRarity": {
+        "common": 0.7,
+        "uncommon": 0.2,
+        "rare": 0.08,
+        "epic": 0.015,
+        "legendary": 0.005
+      }
+    }
+  },
+  {
+    "id": "shadybough-woods",
+    "name": "Shadybough Woods",
+    "accentColor": "#22c55e",
+    "difficultyRange": {
+      "min": 1,
+      "max": 3
+    },
+    "bossQuestThreshold": 0.75,
+    "enemyIds": [
+      "wandering-treant",
+      "forest-sprite",
+      "screech-owl",
+      "hungry-wolf",
+      "malignant-sentinel"
+    ],
+    "nextZones": [],
+    "lootTable": {
+      "zoneSpecific": [],
+      "weightedRarity": {
+        "common": 0.7,
+        "uncommon": 0.2,
+        "rare": 0.08,
+        "epic": 0.015,
+        "legendary": 0.005
+      }
+    }
+  },
+  {
+    "id": "old-road-west",
+    "name": "The Old Road West",
+    "accentColor": "#d97706",
+    "difficultyRange": {
+      "min": 1,
+      "max": 3
+    },
+    "bossQuestThreshold": 0.75,
+    "enemyIds": [
+      "outlaw-footpad",
+      "outlaw-ruffian",
+      "outlaw-henchman",
+      "crow",
+      "outlaw-ringleader"
+    ],
+    "nextZones": [
+    ],
+    "lootTable": {
+      "zoneSpecific": [],
+      "weightedRarity": {
+        "common": 0.7,
+        "uncommon": 0.2,
+        "rare": 0.08,
+        "epic": 0.015,
+        "legendary": 0.005
+      }
+    }
+  }
+]

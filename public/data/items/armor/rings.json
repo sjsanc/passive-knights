@@ -1,0 +1,14 @@
+[
+  {
+    "id": "silver-band",
+    "name": "Silver Band",
+    "description": "A simple silver ring that channels magical energy. Grants 50 mana.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "ring-silver",
+    "components": {
+      "equippable": { "slot": "ring1" },
+      "resourceGrant": { "resourceType": "mana", "amount": 50 }
+    }
+  }
+]

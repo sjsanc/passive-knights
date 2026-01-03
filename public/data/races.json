@@ -1,0 +1,26 @@
+{
+  "human": {
+    "strength": 7,
+    "agility": 6,
+    "intellect": 6,
+    "spirit": 7
+  },
+  "orc": {
+    "strength": 8,
+    "agility": 7,
+    "intellect": 5,
+    "spirit": 6
+  },
+  "elf": {
+    "strength": 5,
+    "agility": 7,
+    "intellect": 8,
+    "spirit": 6
+  },
+  "dwarf": {
+    "strength": 7,
+    "agility": 5,
+    "intellect": 6,
+    "spirit": 8
+  }
+}

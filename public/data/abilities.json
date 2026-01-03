@@ -1,0 +1,210 @@
+[
+  {
+    "id": "violent-strike-i",
+    "name": "Violent Strike I",
+    "description": "A powerful melee strike enhanced with attack power.",
+    "icon": "ability-violent-strike",
+    "baseId": "violent-strike",
+    "rank": 1,
+    "weaponRequirement": "melee",
+    "resourceType": "rage",
+    "resourceCost": 20,
+    "cooldown": 6000,
+    "targeting": "current_target",
+    "actions": [
+      {
+        "type": "deal_damage",
+        "baseDamage": 15,
+        "damageType": "physical",
+        "damageScaling": [{ "stat": "attackPower", "coefficient": 0.5 }]
+      }
+    ]
+  },
+  {
+    "id": "whirlwind-i",
+    "name": "Whirlwind I",
+    "description": "Spin in a deadly arc, striking all nearby enemies.",
+    "icon": "ability-whirlwind",
+    "baseId": "whirlwind",
+    "rank": 1,
+    "weaponRequirement": "melee",
+    "resourceType": "rage",
+    "resourceCost": 35,
+    "cooldown": 10000,
+    "targeting": "all_enemies",
+    "maxTargets": 4,
+    "actions": [
+      {
+        "type": "deal_damage",
+        "baseDamage": 10,
+        "damageType": "physical",
+        "damageScaling": [{ "stat": "attackPower", "coefficient": 0.3 }]
+      }
+    ]
+  },
+  {
+    "id": "butchers-cut-i",
+    "name": "Butcher's Cut I",
+    "description": "A vicious strike that causes the target to bleed for 4 damage per second for 6 seconds.",
+    "icon": "ability-butchers-cut",
+    "baseId": "butchers-cut",
+    "rank": 1,
+    "weaponRequirement": "melee",
+    "resourceType": "rage",
+    "resourceCost": 25,
+    "cooldown": 8000,
+    "targeting": "current_target",
+    "actions": [
+      {
+        "type": "deal_damage",
+        "baseDamage": 8,
+        "damageType": "physical",
+        "damageScaling": [{ "stat": "attackPower", "coefficient": 0.3 }]
+      },
+      {
+        "type": "apply_effect",
+        "effectId": "bleed",
+        "effectDuration": 6000,
+        "baseDamagePerTick": 4
+      }
+    ]
+  },
+  {
+    "id": "hunters-shot-i",
+    "name": "Hunter's Shot I",
+    "description": "A carefully aimed shot with high critical chance.",
+    "icon": "ability-hunters-shot",
+    "baseId": "hunters-shot",
+    "rank": 1,
+    "weaponRequirement": "ranged",
+    "resourceType": "none",
+    "resourceCost": 0,
+    "cooldown": 8000,
+    "castTime": 2000,
+    "targeting": "current_target",
+    "actions": [
+      {
+        "type": "deal_damage",
+        "baseDamage": 35,
+        "damageType": "physical",
+        "damageScaling": [{ "stat": "attackPower", "coefficient": 0.8 }]
+      }
+    ]
+  },
+  {
+    "id": "fireball-i",
+    "name": "Fireball I",
+    "description": "Hurls a ball of fire at the target, dealing fire damage and applying a burn that deals 5 fire damage per second for 4 seconds.",
+    "icon": "ability-fireball",
+    "baseId": "fireball",
+    "rank": 1,
+    "weaponRequirement": "none",
+    "resourceType": "mana",
+    "resourceCost": 35,
+    "cooldown": 8000,
+    "castTime": 2000,
+    "targeting": "current_target",
+    "actions": [
+      {
+        "type": "deal_damage",
+        "baseDamage": 40,
+        "damageType": "fire",
+        "damageScaling": [{ "stat": "spellPower", "coefficient": 1.0 }]
+      },
+      {
+        "type": "apply_effect",
+        "effectId": "burning",
+        "effectDuration": 4000,
+        "baseDamagePerTick": 5
+      }
+    ]
+  },
+  {
+    "id": "frostbolt-i",
+    "name": "Frostbolt I",
+    "description": "A bolt of frost that damages and slows the target for 5 seconds.",
+    "icon": "ability-frostbolt",
+    "baseId": "frostbolt",
+    "rank": 1,
+    "weaponRequirement": "none",
+    "resourceType": "mana",
+    "resourceCost": 30,
+    "cooldown": 6000,
+    "castTime": 1500,
+    "targeting": "current_target",
+    "actions": [
+      {
+        "type": "deal_damage",
+        "baseDamage": 30,
+        "damageType": "frost",
+        "damageScaling": [{ "stat": "spellPower", "coefficient": 0.8 }]
+      },
+      {
+        "type": "apply_effect",
+        "effectId": "chilled",
+        "effectDuration": 5000
+      }
+    ]
+  },
+  {
+    "id": "healing-touch-i",
+    "name": "Healing Touch I",
+    "description": "Heals the lowest health ally.",
+    "icon": "ability-healing-touch",
+    "baseId": "healing-touch",
+    "rank": 1,
+    "weaponRequirement": "none",
+    "resourceType": "mana",
+    "resourceCost": 25,
+    "cooldown": 5000,
+    "targeting": "lowest_hp_ally",
+    "actions": [
+      {
+        "type": "heal",
+        "baseHealing": 30,
+        "healingScaling": [{ "stat": "spellPower", "coefficient": 0.8 }]
+      }
+    ]
+  },
+  {
+    "id": "renew-i",
+    "name": "Renew I",
+    "description": "Places a healing effect on an ally that heals 8 health every second for 6 seconds.",
+    "icon": "ability-renew",
+    "baseId": "renew",
+    "rank": 1,
+    "weaponRequirement": "none",
+    "resourceType": "mana",
+    "resourceCost": 20,
+    "cooldown": 4000,
+    "targeting": "lowest_hp_ally",
+    "actions": [
+      {
+        "type": "apply_effect",
+        "effectId": "renewal",
+        "effectDuration": 6000,
+        "baseHealPerTick": 8
+      }
+    ]
+  },
+  {
+    "id": "battle-shout-i",
+    "name": "Battle Shout I",
+    "description": "Increases the damage of all allies by 15% for 15 seconds.",
+    "icon": "ability-battle-shout",
+    "baseId": "battle-shout",
+    "rank": 1,
+    "weaponRequirement": "none",
+    "resourceType": "rage",
+    "resourceCost": 30,
+    "cooldown": 30000,
+    "targeting": "all_allies",
+    "actions": [
+      {
+        "type": "apply_effect",
+        "effectId": "battle-fury",
+        "effectDuration": 15000
+      }
+    ]
+  }
+]

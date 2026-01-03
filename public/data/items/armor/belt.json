@@ -1,0 +1,14 @@
+[
+  {
+    "id": "leather-belt",
+    "name": "Leather Belt",
+    "description": "A thick leather belt worn around the waist.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-leather-belt",
+    "components": {
+      "equippable": { "slot": "belt" },
+      "armor": { "type": "leather", "armor": 4 }
+    }
+  }
+]

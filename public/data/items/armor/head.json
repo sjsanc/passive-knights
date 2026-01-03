@@ -1,0 +1,26 @@
+[
+  {
+    "id": "leather-skullcap",
+    "name": "Leather Skullcap",
+    "description": "A simple leather cap that provides basic head protection.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-leather-head",
+    "components": {
+      "equippable": { "slot": "head" },
+      "armor": { "type": "leather", "armor": 5 }
+    }
+  },
+  {
+    "id": "woolen-cap",
+    "name": "Woolen Cap",
+    "description": "A warm woolen cap that provides minimal protection.",
+    "rarity": "common",
+    "category": "equipment",
+    "icon": "armor-cloth-head",
+    "components": {
+      "equippable": { "slot": "head" },
+      "armor": { "type": "cloth", "armor": 2 }
+    }
+  }
+]
